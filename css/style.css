@@ -952,3 +952,10 @@ footer .footer-logo {
     font-size: 10px;
   }
 }
+
+/* Expansão da vitrine de acessórios */
+.product-grid-extra { margin-top: 18px; }
+.product-grid-extra[hidden] { display: none !important; }
+.products-toggle-wrap { display:flex; justify-content:center; margin-top:26px; }
+.products-toggle { cursor:pointer; background:transparent; font:inherit; }
+.products-toggle:hover { border-color:#17c9ed; color:#20d2f2; }
