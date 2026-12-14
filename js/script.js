@@ -8,6 +8,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const menuToggle = document.getElementById("menuToggle");
   const mainNav = document.getElementById("mainNav");
   const year = document.getElementById("year");
+  const toggleProducts = document.getElementById("toggleProducts");
+  const extraProducts = document.getElementById("extraProducts");
 
   menuToggle?.addEventListener("click", () => {
     const open = mainNav.classList.toggle("open");
@@ -19,6 +21,15 @@ document.addEventListener("DOMContentLoaded", () => {
       mainNav.classList.remove("open");
       menuToggle?.setAttribute("aria-expanded", "false");
     });
+  });
+
+  toggleProducts?.addEventListener("click", () => {
+    const expanded = toggleProducts.getAttribute("aria-expanded") === "true";
+    toggleProducts.setAttribute("aria-expanded", String(!expanded));
+    extraProducts.hidden = expanded;
+    toggleProducts.innerHTML = expanded
+      ? 'Ver mais acessórios <span aria-hidden="true">＋</span>'
+      : 'Ver menos <span aria-hidden="true">−</span>';
   });
 
   if (year) {
