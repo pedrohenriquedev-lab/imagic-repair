@@ -69,7 +69,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // Identifica qual mensagem deve ser enviada
   function getMessage(product) {
     if (!product) {
-      return defaultMessage;
+      return "Olá! Vim pelo site oficial da Imagic Repair.\\n\\n" +
+      "Tenho interesse em " + product + ". Gostaria de confirmar a disponibilidade e receber mais informações.";
     }
 
     const name = product
