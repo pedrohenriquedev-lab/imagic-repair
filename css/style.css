@@ -959,3 +959,11 @@ footer .footer-logo {
 .products-toggle-wrap { display:flex; justify-content:center; margin-top:26px; }
 .products-toggle { cursor:pointer; background:transparent; font:inherit; }
 .products-toggle:hover { border-color:#17c9ed; color:#20d2f2; }
+
+
+/* Página de privacidade */
+.privacy-page{max-width:850px;margin:0 auto;padding:70px 7%;color:#dceafa}
+.privacy-page h1,.privacy-page h2{color:#fff}
+.privacy-page p,.privacy-page li{color:#aebed1}
+.privacy-page a{color:#20d2f2;text-decoration:underline}
+.privacy-back{display:inline-block;margin-top:24px}
