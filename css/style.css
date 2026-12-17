@@ -1025,3 +1025,98 @@ footer .footer-logo {
   .protect-actions { gap:13px; }
   .protect-button { width:100%; }
 }
+
+
+/* =========================================
+   REFINO VISUAL DO IMAGIC PROTECT
+========================================= */
+.protect-section {
+  padding-top: 92px;
+  padding-bottom: 92px;
+  background:
+    radial-gradient(ellipse at 16% 0%, #087ba833 0, transparent 38%),
+    radial-gradient(ellipse at 84% 55%, #087bd044 0, transparent 42%),
+    linear-gradient(118deg, #050d19 0%, #092238 52%, #04101d 100%);
+}
+.protect-section::before {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 1px solid #39d9f01c;
+  border-radius: 22px;
+  pointer-events: none;
+}
+.protect-content { max-width: 790px; }
+.protect-brand-name { text-shadow: 0 0 28px #18d5f044; }
+.protect-content h2 { max-width: 690px; }
+.protect-intro { font-size: 15px; line-height: 1.75; }
+.protect-benefits { gap: 14px; margin: 30px 0; }
+.protect-benefit {
+  position: relative;
+  overflow: hidden;
+  min-height: 104px;
+  padding: 18px;
+  border-color: #1b5b76;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #0d2c43ed, #071827f2);
+  box-shadow: 0 8px 24px #00000022;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease, background .25s ease;
+}
+.protect-benefit::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: linear-gradient(115deg, transparent 15%, #39e6ff20 48%, transparent 78%);
+  transform: translateX(-65%);
+  transition: opacity .25s ease, transform .45s ease;
+  pointer-events: none;
+}
+.protect-benefit:hover {
+  transform: translateY(-7px) scale(1.015);
+  border-color: #35e2fa;
+  background: linear-gradient(145deg, #103b56, #081c2d);
+  box-shadow: 0 13px 30px #00c8ed25, 0 0 22px #12d8f02b;
+}
+.protect-benefit:hover::before {
+  opacity: 1;
+  transform: translateX(65%);
+}
+.protect-benefit-icon {
+  position: relative;
+  z-index: 1;
+  flex-basis: 40px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #1b8ca8;
+  box-shadow: 0 0 15px #12cde522;
+}
+.protect-benefit strong,
+.protect-benefit small { position: relative; z-index: 1; }
+.protect-benefit strong { font-size: 13px; }
+.protect-benefit small { font-size: 11px; }
+.protect-button {
+  min-height: 52px;
+  border: 1px solid #52e8ff88;
+  box-shadow: 0 10px 30px #008dcc55, 0 0 22px #13cde933;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.protect-button:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.1);
+  box-shadow: 0 14px 36px #008dcc77, 0 0 28px #13cde955;
+}
+.protect-price strong { text-shadow: 0 0 20px #2bdcf355; }
+.protect-terms { font-size: 10px; line-height: 1.65; }
+
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .protect-benefit:hover { transform: none; }
+  .protect-benefit::before { display: none; }
+}
+@media (max-width: 650px) {
+  .protect-section { padding: 54px 6%; }
+  .protect-section::before { inset: 9px; border-radius: 16px; }
+  .protect-benefit { min-height: 0; padding: 15px; }
+  .protect-benefit:hover { transform: none; }
+  .protect-visual { min-height: 215px; }
+}
