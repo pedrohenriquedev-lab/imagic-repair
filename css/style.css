@@ -967,3 +967,61 @@ footer .footer-logo {
 .privacy-page p,.privacy-page li{color:#aebed1}
 .privacy-page a{color:#20d2f2;text-decoration:underline}
 .privacy-back{display:inline-block;margin-top:24px}
+
+
+/* =========================================
+   ASSINATURA IMAGIC PROTECT
+========================================= */
+.protect-section {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(220px, .65fr);
+  align-items: center; gap: 34px; padding: 82px 9%;
+  background: radial-gradient(ellipse at 80% 45%, #06476a 0, transparent 43%), linear-gradient(115deg, #06111f 0%, #071b2c 55%, #04101d 100%);
+  border-top: 1px solid #12445d; border-bottom: 1px solid #12445d;
+}
+.protect-content { position: relative; z-index: 2; max-width: 760px; }
+.protect-brand { display:flex; align-items:center; gap:13px; margin:13px 0 7px; }
+.protect-brand-name { font-size:clamp(34px,4vw,52px); line-height:1; font-weight:900; letter-spacing:-2px; color:#f7fbff; }
+.protect-brand-name em { color:#18d5f0; font-style:normal; }
+.protect-shield { display:grid; place-items:center; width:43px; height:43px; border:2px solid #1bd5ef; border-radius:13px 13px 18px 18px; color:#1bd5ef; font-size:27px; font-weight:900; box-shadow:0 0 22px #11cde655; }
+.protect-content h2 { max-width:660px; margin:13px 0; font-size:clamp(28px,3.3vw,42px); line-height:1.12; letter-spacing:-1.4px; }
+.protect-intro { max-width:560px; color:#a9bfd1; font-size:14px; }
+.protect-benefits { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:26px 0; }
+.protect-benefit { display:flex; align-items:flex-start; gap:12px; min-height:82px; padding:15px; border:1px solid #15506a; border-radius:11px; background:linear-gradient(145deg,#0b2538dd,#061522dd); }
+.protect-benefit-icon { flex:0 0 34px; display:grid; place-items:center; width:34px; height:34px; border-radius:9px; background:#073b52; color:#25d9f2; font-size:21px; font-weight:800; }
+.protect-benefit strong,.protect-benefit small { display:block; }
+.protect-benefit strong { color:#f4f9ff; font-size:13px; line-height:1.35; }
+.protect-benefit small { margin-top:5px; color:#91aabe; font-size:10px; line-height:1.45; }
+.protect-actions { display:flex; align-items:center; flex-wrap:wrap; gap:18px; }
+.protect-button { min-width:190px; padding:15px 22px; background:linear-gradient(110deg,#08c9e9,#087bd1); color:#fff; box-shadow:0 8px 28px #008dcc44; }
+.protect-price { display:flex; align-items:baseline; gap:7px; }
+.protect-price strong { color:#2bdcf3; font-size:30px; letter-spacing:-1px; }
+.protect-price small { color:#b2c5d6; font-size:12px; }
+.protect-terms { max-width:610px; margin:16px 0 0; color:#829bad; font-size:10px; line-height:1.5; }
+.protect-visual { position:relative; z-index:1; min-height:330px; display:grid; place-items:center; }
+.protect-phone { position:relative; width:178px; height:300px; padding:9px; border:2px solid #35d9f1; border-radius:31px; background:linear-gradient(145deg,#1a5672,#071525 65%); transform:rotate(8deg); box-shadow:0 0 45px #00c9ed44,inset 0 0 18px #21cce533; }
+.protect-phone:before { content:""; position:absolute; z-index:2; top:12px; left:50%; width:54px; height:13px; transform:translateX(-50%); border-radius:0 0 10px 10px; background:#030b14; }
+.protect-phone-screen { height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; border-radius:22px; background:radial-gradient(circle at 50% 38%,#087ba8,#061729 70%); color:#bff8ff; text-align:center; font-size:12px; font-weight:900; letter-spacing:2px; }
+.protect-phone-check { display:grid; place-items:center; width:82px; height:82px; border:4px solid #28d9f2; border-radius:50%; color:#28d9f2; font-size:52px; box-shadow:0 0 30px #16d6ed66; }
+.protect-seal { position:absolute; right:-2px; bottom:17px; display:flex; flex-direction:column; align-items:center; padding:15px 20px; border:1px solid #23d7ed; border-radius:12px; background:#061522; box-shadow:0 0 28px #00c9ed55; transform:rotate(-5deg); }
+.protect-seal span { color:#d9faff; font-size:13px; font-weight:800; }
+.protect-seal strong { color:#20d7ef; font-size:22px; letter-spacing:1px; }
+.protect-seal small { color:#9bbacb; font-size:8px; letter-spacing:1.5px; }
+.protect-orbit { position:absolute; z-index:-1; border:1px solid #14c8e522; border-radius:50%; pointer-events:none; }
+.protect-orbit-one { width:480px; height:480px; right:-130px; top:-170px; }
+.protect-orbit-two { width:330px; height:330px; right:-55px; top:-95px; }
+@media (max-width:900px) {
+  .protect-section { padding:70px 7%; grid-template-columns:minmax(0,1fr) 220px; gap:20px; }
+  .protect-visual { transform:scale(.85); }
+}
+@media (max-width:650px) {
+  .protect-section { grid-template-columns:1fr; padding:62px 6%; gap:4px; }
+  .protect-content h2 { font-size:31px; }
+  .protect-benefits { grid-template-columns:1fr; gap:9px; margin:20px 0; }
+  .protect-benefit { min-height:0; padding:13px; }
+  .protect-visual { min-height:230px; transform:scale(.78); margin-top:-5px; }
+  .protect-phone { width:155px; height:255px; }
+  .protect-seal { right:calc(50% - 135px); bottom:0; }
+  .protect-actions { gap:13px; }
+  .protect-button { width:100%; }
+}
