@@ -1504,3 +1504,112 @@ footer .footer-logo {
     transform: none !important;
   }
 }
+
+
+/* =========================================
+   IMAGIC PROTECT — DESTAQUE CHAMPAGNE
+   Mantém a identidade escura do site e reduz o excesso de azul.
+========================================= */
+.protect-section {
+  background:
+    radial-gradient(ellipse at 14% 8%, #c49a4b20 0, transparent 38%),
+    radial-gradient(ellipse at 84% 52%, #b8873b1c 0, transparent 42%),
+    linear-gradient(118deg, #090d14 0%, #171a20 53%, #0b1017 100%);
+  border-top-color: #8b6b38;
+  border-bottom-color: #8b6b38;
+}
+.protect-section::before {
+  border-color: #d8b56b35;
+}
+.protect-brand-name em,
+.protect-price strong {
+  color: #e7c783;
+  text-shadow: 0 0 22px #d6ad5a35;
+}
+.protect-shield {
+  color: #e7c783;
+  border-color: #c9a45d;
+  box-shadow: 0 0 20px #c9a45d30;
+}
+.protect-benefit {
+  border-color: #80683f;
+  background: linear-gradient(145deg, #29251e, #171a20 78%);
+  box-shadow: 0 8px 24px #00000035;
+}
+.protect-benefit::before {
+  background: linear-gradient(115deg, transparent 15%, #f4d99b24 48%, transparent 78%);
+}
+.protect-benefit-icon {
+  color: #f0d69e;
+  border-color: #a9874e;
+  background: #40341f;
+  box-shadow: 0 0 14px #d2aa5b22;
+}
+.protect-benefit:hover,
+.protect-benefit:focus-within {
+  border-color: #e4c27c;
+  background: linear-gradient(145deg, #39301f, #1c2027);
+  box-shadow: 0 18px 38px #00000088, 0 0 0 1px #e4c27c55, 0 0 27px #d4ad603d, inset 0 0 22px #f0d69e0c;
+}
+.protect-benefit:hover .protect-benefit-icon {
+  color: #fff8e8;
+  background: #806333;
+  box-shadow: 0 0 20px #e0bd7370;
+}
+.protect-button {
+  color: #17130c;
+  border: 1px solid #f3d99e;
+  background: linear-gradient(110deg, #f0d69e, #c69a50);
+  box-shadow: 0 9px 26px #b8893b3d, 0 0 18px #d7b66a20;
+}
+.protect-button:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 14px 32px #b8893b55, 0 0 25px #e2c27a44;
+}
+.protect-phone {
+  border-color: #d4b36e;
+  background: linear-gradient(145deg, #80633a, #171a20 65%);
+  box-shadow: 0 0 38px #c49a4b30, inset 0 0 18px #e2c27a20;
+}
+.protect-phone-screen {
+  background: radial-gradient(circle at 50% 38%, #80633a, #171a20 72%);
+  color: #fff0cc;
+}
+.protect-phone-check {
+  color: #f1d79e;
+  border-color: #e2c27a;
+  box-shadow: 0 0 26px #e2c27a44;
+}
+.protect-seal {
+  border-color: #d4b36e;
+  background: #171a20;
+  box-shadow: 0 0 25px #c49a4b35;
+}
+.protect-seal span { color: #fff0d0; }
+.protect-seal strong { color: #e7c783; }
+.protect-seal small { color: #c2b18e; }
+.protect-orbit { border-color: #d6b46b20; }
+
+@media (max-width: 650px) {
+  .protect-section {
+    padding: 44px 5.5% 32px;
+    background:
+      radial-gradient(ellipse at 50% 0%, #c49a4b20 0, transparent 44%),
+      linear-gradient(160deg, #171a20 0%, #0c1118 100%);
+  }
+  .protect-section::before { border-color: #d8b56b30; }
+  .protect-benefit {
+    min-height: 0;
+    padding: 14px 13px;
+    border-color: #80683f;
+    background: linear-gradient(145deg, #29251e, #171a20);
+  }
+  .protect-benefit strong { font-size: 13px; }
+  .protect-benefit small { font-size: 11px; }
+  .protect-button {
+    min-height: 52px;
+    color: #17130c;
+  }
+  .protect-price strong { color: #e7c783; }
+  .protect-visual { min-height: 190px; }
+}
