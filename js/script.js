@@ -5,16 +5,39 @@ document.addEventListener("DOMContentLoaded", () => {
   const toggleProducts = document.getElementById("toggleProducts");
   const extraProducts = document.getElementById("extraProducts");
 
-  menuToggle?.addEventListener("click", () => {
-    const open = mainNav.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", String(open));
+  const closeMenu = () => {
+    mainNav?.classList.remove("open");
+    menuToggle?.setAttribute("aria-expanded", "false");
+    menuToggle?.setAttribute("aria-label", "Abrir menu");
+  };
+
+  const openMenu = () => {
+    mainNav?.classList.add("open");
+    menuToggle?.setAttribute("aria-expanded", "true");
+    menuToggle?.setAttribute("aria-label", "Fechar menu");
+  };
+
+  menuToggle?.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const isOpen = mainNav?.classList.contains("open");
+    if (isOpen) closeMenu();
+    else openMenu();
+  });
+
+  // Fecha ao tocar/clicar em qualquer área fora do menu e do botão.
+  document.addEventListener("click", (event) => {
+    if (!mainNav?.classList.contains("open")) return;
+    if (mainNav.contains(event.target) || menuToggle?.contains(event.target)) return;
+    closeMenu();
+  });
+
+  // Também fecha com Escape e ao escolher um link do menu.
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenu();
   });
 
   mainNav?.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      mainNav.classList.remove("open");
-      menuToggle?.setAttribute("aria-expanded", "false");
-    });
+    link.addEventListener("click", closeMenu);
   });
 
   toggleProducts?.addEventListener("click", () => {
