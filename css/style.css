@@ -1613,3 +1613,45 @@ footer .footer-logo {
   .protect-price strong { color: #e7c783; }
   .protect-visual { min-height: 190px; }
 }
+
+/* Atalho flutuante do Instagram ao lado do WhatsApp */
+.floating-instagram {
+  position: fixed;
+  right: 88px;
+  bottom: 22px;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  border: 1px solid #ffffff35;
+  border-radius: 50%;
+  color: #fff;
+  background: radial-gradient(circle at 30% 105%, #ffd776 0 12%, #f56040 38%, #c13584 66%, #833ab4 88%);
+  box-shadow: 0 8px 25px #0008;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+.floating-instagram svg { width: 27px; height: 27px; }
+.floating-instagram:hover,
+.floating-instagram:focus-visible {
+  transform: translateY(-4px) scale(1.06);
+  box-shadow: 0 12px 28px #0009, 0 0 18px #c1358466;
+  filter: brightness(1.08);
+}
+.floating-instagram:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+@media (max-width: 650px) {
+  .floating-instagram {
+    right: 82px;
+    bottom: 18px;
+    width: 50px;
+    height: 50px;
+  }
+  .floating-instagram svg { width: 25px; height: 25px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-instagram { transition: none; }
+  .floating-instagram:hover { transform: none; }
+}
