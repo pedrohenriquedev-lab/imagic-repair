@@ -1762,3 +1762,41 @@ footer .footer-logo {
   }
   .protect-price strong { color: #c2bcff; }
 }
+
+
+/* WhatsApp flutuante: ícone oficial e animação consistente com Instagram */
+.floating-whatsapp {
+  color: #fff;
+  text-decoration: none;
+  transition: transform .22s ease, box-shadow .22s ease, filter .22s ease;
+  will-change: transform;
+}
+.floating-whatsapp svg {
+  display: block;
+  width: 29px;
+  height: 29px;
+}
+.floating-whatsapp:hover,
+.floating-whatsapp:focus-visible {
+  transform: translateY(-5px) scale(1.07);
+  background: #13b96c;
+  box-shadow: 0 12px 28px #0009, 0 0 20px #17c97866;
+  filter: brightness(1.08);
+}
+.floating-whatsapp:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+@media (max-width: 650px) {
+  .floating-whatsapp {
+    right: 18px;
+    bottom: 18px;
+    width: 50px;
+    height: 50px;
+  }
+  .floating-whatsapp svg { width: 27px; height: 27px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-whatsapp { transition: none; }
+  .floating-whatsapp:hover { transform: none; }
+}
