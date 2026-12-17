@@ -1655,3 +1655,110 @@ footer .footer-logo {
   .floating-instagram { transition: none; }
   .floating-instagram:hover { transform: none; }
 }
+
+
+/* =========================================
+   IMAGIC PROTECT — IDENTIDADE PREMIUM
+   Azul-noite, violeta profundo e acabamento platinum.
+========================================= */
+.protect-section {
+  background:
+    radial-gradient(ellipse at 82% 42%, #6557c52b 0, transparent 39%),
+    radial-gradient(ellipse at 12% 0%, #34417d24 0, transparent 36%),
+    linear-gradient(118deg, #080b18 0%, #11152b 52%, #090d1b 100%);
+  border-top-color: #57517f;
+  border-bottom-color: #57517f;
+}
+.protect-section::before {
+  border-color: #b8b4e52b;
+}
+.protect-section .eyebrow {
+  color: #b9b5ee;
+}
+.protect-section .pulse {
+  background: #a99df8;
+  box-shadow: 0 0 12px #a99df8;
+}
+.protect-brand-name em,
+.protect-price strong {
+  color: #b9b3ff;
+  text-shadow: 0 0 22px #8d83ef38;
+}
+.protect-shield {
+  color: #c8c4ff;
+  border-color: #8f87db;
+  background: #252344;
+  box-shadow: 0 0 22px #8f87db35;
+}
+.protect-benefit {
+  border-color: #48436f;
+  background: linear-gradient(145deg, #20213b, #111629 78%);
+  box-shadow: 0 10px 28px #00000042;
+}
+.protect-benefit::before {
+  background: linear-gradient(115deg, transparent 15%, #b5adff20 48%, transparent 78%);
+}
+.protect-benefit-icon {
+  color: #d1ccff;
+  border-color: #7169ad;
+  background: #302d55;
+  box-shadow: 0 0 15px #8f87db28;
+}
+.protect-benefit:hover,
+.protect-benefit:focus-within {
+  border-color: #aaa2f5;
+  background: linear-gradient(145deg, #302e52, #171b32);
+  box-shadow: 0 18px 38px #00000088, 0 0 0 1px #aaa2f544, 0 0 28px #8176dc35, inset 0 0 22px #b9b3ff0c;
+}
+.protect-benefit:hover .protect-benefit-icon {
+  color: #fff;
+  background: #514a87;
+  box-shadow: 0 0 20px #a99df866;
+}
+.protect-button {
+  color: #fff;
+  border: 1px solid #c5bfff;
+  background: linear-gradient(110deg, #7770c9, #514a9b);
+  box-shadow: 0 10px 28px #514a9b55, 0 0 20px #8f87db24;
+}
+.protect-button:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 14px 34px #514a9b77, 0 0 26px #a99df844;
+}
+.protect-phone {
+  border-color: #a9a2ef;
+  background: linear-gradient(145deg, #494477, #15182d 68%);
+  box-shadow: 0 0 42px #8278dc35, inset 0 0 18px #b9b3ff20;
+}
+.protect-phone-screen {
+  background: radial-gradient(circle at 50% 38%, #494477, #11162b 72%);
+  color: #eeedff;
+}
+.protect-phone-check {
+  color: #d4d0ff;
+  border-color: #b5adff;
+  box-shadow: 0 0 28px #a99df855;
+}
+.protect-seal {
+  border-color: #a9a2ef;
+  background: #171a31;
+  box-shadow: 0 0 26px #8278dc38;
+}
+.protect-seal span { color: #f1efff; }
+.protect-seal strong { color: #c2bcff; }
+.protect-seal small { color: #b5b1d7; }
+.protect-orbit { border-color: #aaa2f522; }
+
+@media (max-width: 650px) {
+  .protect-section {
+    background:
+      radial-gradient(ellipse at 50% 0%, #6557c52b 0, transparent 45%),
+      linear-gradient(160deg, #11152b 0%, #090d1b 100%);
+  }
+  .protect-section::before { border-color: #b8b4e52b; }
+  .protect-benefit {
+    border-color: #48436f;
+    background: linear-gradient(145deg, #20213b, #111629);
+  }
+  .protect-price strong { color: #c2bcff; }
+}
