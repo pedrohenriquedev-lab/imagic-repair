@@ -1800,3 +1800,70 @@ footer .footer-logo {
   .floating-whatsapp { transition: none; }
   .floating-whatsapp:hover { transform: none; }
 }
+
+
+/* IMAGIC PROTECT — retorno à identidade azul principal */
+#imagic-protect.protect-section {
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(0, 174, 239, .20), transparent 42%),
+    linear-gradient(135deg, #061b35 0%, #073b70 52%, #06172d 100%) !important;
+  border: 1px solid rgba(0, 174, 239, .42) !important;
+}
+#imagic-protect.protect-section::before {
+  border-color: rgba(0, 174, 239, .30) !important;
+  background: linear-gradient(135deg, rgba(0, 116, 210, .13), rgba(0, 174, 239, .05)) !important;
+}
+#imagic-protect .protect-brand-name em,
+#imagic-protect .protect-price strong { color: #22c7ff !important; }
+#imagic-protect .protect-shield {
+  color: #22c7ff !important;
+  border-color: #22c7ff !important;
+  box-shadow: 0 0 22px rgba(34, 199, 255, .32) !important;
+}
+#imagic-protect .protect-benefit {
+  border-color: rgba(31, 159, 232, .45) !important;
+  background: linear-gradient(145deg, rgba(8, 55, 96, .94), rgba(4, 27, 52, .96)) !important;
+}
+#imagic-protect .protect-benefit::before {
+  background: linear-gradient(110deg, transparent, rgba(34, 199, 255, .10), transparent) !important;
+}
+#imagic-protect .protect-benefit-icon {
+  color: #22c7ff !important;
+  background: rgba(0, 126, 210, .24) !important;
+}
+#imagic-protect .protect-benefit:hover,
+#imagic-protect .protect-benefit:focus-within {
+  border-color: #22c7ff !important;
+  box-shadow: 0 12px 30px rgba(0, 139, 220, .18) !important;
+}
+#imagic-protect .protect-button {
+  background: linear-gradient(110deg, #08b9ef, #0868c9) !important;
+  color: #fff !important;
+  box-shadow: 0 8px 28px rgba(0, 139, 220, .34) !important;
+}
+#imagic-protect .protect-button:hover {
+  background: linear-gradient(110deg, #35ceff, #0878df) !important;
+}
+#imagic-protect .protect-phone {
+  border-color: #22c7ff !important;
+  background: linear-gradient(145deg, #126ca0, #071b35 65%) !important;
+  box-shadow: 0 0 45px rgba(0, 174, 239, .28), inset 0 0 18px rgba(34, 199, 255, .18) !important;
+}
+#imagic-protect .protect-phone-screen {
+  background: radial-gradient(circle at 50% 38%, #087eb8, #061729 70%) !important;
+  color: #d4f6ff !important;
+}
+#imagic-protect .protect-phone-check {
+  border-color: #22c7ff !important;
+  color: #22c7ff !important;
+  box-shadow: 0 0 30px rgba(34, 199, 255, .34) !important;
+}
+#imagic-protect .protect-seal {
+  border-color: #22c7ff !important;
+  background: #061d38 !important;
+  box-shadow: 0 0 28px rgba(0, 174, 239, .26) !important;
+}
+#imagic-protect .protect-seal strong { color: #22c7ff !important; }
+#imagic-protect .protect-seal span { color: #e5f7ff !important; }
+#imagic-protect .protect-seal small { color: #a8d9ee !important; }
+#imagic-protect .protect-orbit { border-color: rgba(34, 199, 255, .14) !important; }
