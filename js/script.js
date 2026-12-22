@@ -1,3 +1,11 @@
+// Inicializa o Google Tag Manager sem script inline, respeitando a CSP do site.
+window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+const gtmScript = document.createElement("script");
+gtmScript.async = true;
+gtmScript.src = "https://www.googletagmanager.com/gtm.js?id=GTM-PFF9VVB4";
+document.head.appendChild(gtmScript);
+
 document.addEventListener("DOMContentLoaded", () => {
   const menuToggle = document.getElementById("menuToggle");
   const mainNav = document.getElementById("mainNav");
