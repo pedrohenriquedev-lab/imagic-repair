@@ -24,14 +24,12 @@ document.addEventListener("DOMContentLoaded", () => {
     else openMenu();
   });
 
-  // Fecha ao tocar/clicar em qualquer área fora do menu e do botão.
   document.addEventListener("click", (event) => {
     if (!mainNav?.classList.contains("open")) return;
     if (mainNav.contains(event.target) || menuToggle?.contains(event.target)) return;
     closeMenu();
   });
 
-  // Também fecha com Escape e ao escolher um link do menu.
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeMenu();
   });
@@ -56,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Olá! Vim pelo site oficial da Imagic Repair.\n\n" +
     "Gostaria de solicitar atendimento e informações sobre os serviços e produtos disponíveis.";
 
-  function openWhatsApp(product = "") {
+  function openWhatsApp(product = "", element = null) {
     const message = product
       ? "Olá! Vim pelo site oficial da Imagic Repair.\n\n" +
         "Tenho interesse em " + product +
@@ -64,14 +62,19 @@ document.addEventListener("DOMContentLoaded", () => {
       : defaultMessage;
 
     const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-    window.open(url, "_blank", "noopener,noreferrer");
 
+    // O GTM pode identificar a origem do clique e o produto/serviço de interesse.
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({
       event: "whatsapp_click",
       product: product || "contato_geral",
-      page_location: window.location.href
+      cta_location: element?.dataset.track || (product ? "product_card" : "whatsapp_link"),
+      page_location: window.location.href,
+      page_title: document.title,
+      link_url: url
     });
+
+    window.open(url, "_blank", "noopener,noreferrer");
   }
 
   document.addEventListener("click", (event) => {
@@ -80,6 +83,6 @@ document.addEventListener("DOMContentLoaded", () => {
     );
     if (!element) return;
     event.preventDefault();
-    openWhatsApp(element.dataset.product || "");
+    openWhatsApp(element.dataset.product || "", element);
   });
 });
